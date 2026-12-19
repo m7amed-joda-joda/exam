@@ -105,7 +105,7 @@ fun Welcome_Screen(modifier: Modifier = Modifier, navController:NavController) {
             modifier = Modifier
                 .fillMaxWidth()
                 .background(Color(0xFFEAEAEA))
-                .padding(bottom = 90.dp, top = 20.dp, start = 24.dp, end = 24.dp),
+                .padding(bottom = 130.dp, top = 20.dp, start = 24.dp, end = 24.dp),
             contentAlignment = Alignment.Center
         ) {
             Button(
